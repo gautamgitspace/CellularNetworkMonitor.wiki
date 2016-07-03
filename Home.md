@@ -6,3 +6,5 @@ Welcome to the CellularNetworkMonitor wiki!
  CelNetMon v1.1 ~ registers device using a JSON POST. Sends everything in plain text.
 
  CelNetMon v1.2 ~ with user permissions for android v6.0+, records DataActivity and DataSate. Testing getNetworkType()
+
+![alt tag](https://raw.githubusercontent.com/gautamgitspace/CellularNetworkMonitor/master/layout.png)
